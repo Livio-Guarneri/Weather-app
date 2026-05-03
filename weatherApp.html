@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en" data-weather="Clear">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="weatherApp.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="card">
+        <div class="search">
+            <span><i class="fa-solid fa-magnifying-glass"></i></span>
+            <input type="text" placeholder="Entrez une ville ..." class="input-value">
+            <button class="btn">Search</button>
+        </div>
+        <div class="text">
+            <h2 class="city"></h2>
+        </div>
+        <div class="weather-img">
+            <span class="icon"></span>
+            <p class="temperature"></p>
+        </div>
+        <div class="condition">
+            <p class="weather-type"></p>
+            <p class="vent"></p>
+        </div>
+    </div>
+
+    <script src="./weatherApp.js"></script>
+</body>
+</html>
